@@ -1,1 +1,1 @@
-Welcome to the Ticket-Machine-Correction wiki!
+Correção dos erros
