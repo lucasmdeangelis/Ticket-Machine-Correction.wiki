@@ -83,7 +83,7 @@ Pontos de Extensão | N/D
 **Sumário** | O troco é devolvido. Vale ressaltar que o troco também é em nota de papel-moeda.
 **Complexidade** | Fácil
 **Regras de Negócio** | N/D
-**Pré-condições** | N/D
+**Pré-condições** | Ter um saldo positivo na máquina.
 **Pós-condição** | O valor em nota de papel-moeda é devolvido e o saldo disponível é zerado.
 **Pontos de Inclusão** | N/D
 **Pontos de Extensão** | N/D
@@ -94,7 +94,7 @@ Pontos de Extensão | N/D
 1 O Cliente solitica devolução do saldo restante como troco | .
 . | 2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel moeda.
 . | 3. O Sistema zera o valor do saldo do usuário.
-. | 3. O sistema informa o saldo atual. Caso de Uso é encerrado.
+. | 4. O sistema informa o saldo atual. Caso de Uso é encerrado.
 
 **Fluxo de Exceção 1: O saldo é insuficiente para solicitar troco.**
 
@@ -107,7 +107,7 @@ Pontos de Extensão | N/D
 
 ## 1.4.1 Tela principal
 
-![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/assets/100386871/445b07c3-b319-4df9-80e2-33a5466b8985)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/ErroFatoIncorreto.png)
 
 # 2 Projeto Orientado a Objetos
 
