@@ -129,7 +129,7 @@ Pontos de Extensão | N/D
 
 ## 2.5 Diagrama de Seqüência – Solicitar troco
 
-![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/img2.png)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/img3.png)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
 de uso.
