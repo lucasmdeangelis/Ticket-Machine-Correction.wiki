@@ -117,19 +117,19 @@ Pontos de Extensão | N/D
 
 ## 2.2 Diagrama de Classes de interação
 
-![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/img3.png)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/img6.png)
 
 ## 2.3 Diagrama de Seqüência – Inserir dinheiro
 
-![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/img4.png)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/img5.png)
 
 ## 2.4 Diagrama de Seqüência – Solicitar bilhete
 
-![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/img5.png)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/img4.png)
 
 ## 2.5 Diagrama de Seqüência – Solicitar troco
 
-![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/img6.png)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/img2.png)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
 de uso.
