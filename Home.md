@@ -14,7 +14,7 @@ Cliente | Usuário da máquina de vender bilhetes.
 
 ## 1.2 Diagrama dos Casos de Uso
 
-!![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/assets/100386871/5c3c726c-c415-4c47-9c9c-ca3cfc540756))
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/assets/100386871/5c3c726c-c415-4c47-9c9c-ca3cfc540756)
 
 ## 1.3.1 CSU01 – Inserir dinheiro
 
