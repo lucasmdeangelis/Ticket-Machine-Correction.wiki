@@ -14,7 +14,7 @@ Cliente | Usuário da máquina de vender bilhetes.
 
 ## 1.2 Diagrama dos Casos de Uso
 
-![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/assets/100386871/5c3c726c-c415-4c47-9c9c-ca3cfc540756)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/img1.png)
 
 ## 1.3.1 CSU01 – Inserir dinheiro
 
@@ -113,23 +113,23 @@ Pontos de Extensão | N/D
 
 ## 2.1 Diagrama de Classes Principal
 
-![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/assets/100386871/bf08dbcb-e6d9-46ed-b34e-4f0f3e8c4301)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/img2.png)
 
 ## 2.2 Diagrama de Classes de interação
 
-![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/assets/100386871/b43e7765-d672-4be1-994c-9a660ff9fe5c)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/img3.png)
 
 ## 2.3 Diagrama de Seqüência – Inserir dinheiro
 
-![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/assets/100386871/41e5c0e7-d98b-4573-b99e-035f7d0467f4)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/img4.png)
 
 ## 2.4 Diagrama de Seqüência – Solicitar bilhete
 
-![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/assets/100386871/a52a83a0-770f-47c0-9d5f-0f6963a63c3d)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/img5.png)
 
 ## 2.5 Diagrama de Seqüência – Solicitar troco
 
-![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/assets/100386871/1c3aa4d2-337c-4e98-bbef-904b30c54cc0)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/blob/master/DOC/img6.png)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
 de uso.
