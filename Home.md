@@ -14,7 +14,7 @@ Cliente | Usuário da máquina de vender bilhetes.
 
 ## 1.2 Diagrama dos Casos de Uso
 
-![img](https://github.com/patrickm97/Source-Code-Inspection/blob/master/img/diagrama%20casos%20de%20uso.png)
+!![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/assets/100386871/5c3c726c-c415-4c47-9c9c-ca3cfc540756))
 
 ## 1.3.1 CSU01 – Inserir dinheiro
 
@@ -107,29 +107,29 @@ Pontos de Extensão | N/D
 
 ## 1.4.1 Tela principal
 
-![img](https://github.com/patrickm97/Source-Code-Inspection/blob/master/img/prototipo.png)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/assets/100386871/445b07c3-b319-4df9-80e2-33a5466b8985)
 
 # 2 Projeto Orientado a Objetos
 
 ## 2.1 Diagrama de Classes Principal
 
-![img](https://github.com/patrickm97/Source-Code-Inspection/blob/master/img/diagrama%20classes.png)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/assets/100386871/bf08dbcb-e6d9-46ed-b34e-4f0f3e8c4301)
 
 ## 2.2 Diagrama de Classes de interação
 
-![img](https://github.com/patrickm97/Source-Code-Inspection/blob/master/img/interacao.png)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/assets/100386871/b43e7765-d672-4be1-994c-9a660ff9fe5c)
 
 ## 2.3 Diagrama de Seqüência – Inserir dinheiro
 
-![img](https://github.com/patrickm97/Source-Code-Inspection/blob/master/img/sequencia%20inserir.png)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/assets/100386871/41e5c0e7-d98b-4573-b99e-035f7d0467f4)
 
 ## 2.4 Diagrama de Seqüência – Solicitar bilhete
 
-![img](https://github.com/patrickm97/Source-Code-Inspection/blob/master/img/sequencia%20solicitar.png)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/assets/100386871/a52a83a0-770f-47c0-9d5f-0f6963a63c3d)
 
 ## 2.5 Diagrama de Seqüência – Solicitar troco
 
-![img](https://github.com/patrickm97/Source-Code-Inspection/blob/master/img/sequencia%20troco.png)
+![image](https://github.com/lucasmdeangelis/Ticket-Machine-Correction/assets/100386871/1c3aa4d2-337c-4e98-bbef-904b30c54cc0)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
 de uso.
