@@ -75,7 +75,7 @@ Pontos de Extensão | N/D
 . | 1. O Sistema informa que o saldo é insuficiente.
 . | 2. Volta ao passo 3 do Fluxo Principal.
 
-**1.3.2 CSU03 – Solicitar troco**
+## 1.3.2 CSU03 – Solicitar troco
 **Identificador** | **CSU03**
 ---- | ----
 **Nome** | Solicitar troco
